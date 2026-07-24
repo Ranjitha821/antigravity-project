@@ -183,6 +183,24 @@ export default function Home() {
       <footer className="app-footer">
         Aetheria Ambient Space Sanctuary • Built with Next.js, React, and Web Audio Synthesizers
       </footer>
+      <footer className="footer">
+  <h2>Contact Us</h2>
+
+  <p>
+    <strong>Email:</strong><br />
+    support@aetheria.com
+  </p>
+
+  <p>
+    <strong>Phone:</strong><br />
+    +91 9876543210
+  </p>
+
+  <p>
+    <strong>Address:</strong><br />
+    Bengaluru, Karnataka
+  </p>
+</footer>
 
       {/* Style overrides for columns spacing on responsive layout */}
       <style jsx>{`
@@ -191,7 +209,8 @@ export default function Home() {
             grid-template-columns: 1fr !important;
           }
         }
-      `}</style>
+      `}
+      </style>
     </div>
   );
 }

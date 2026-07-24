@@ -4,12 +4,16 @@
   --card-border: rgba(255, 255, 255, 0.07);
   --text-primary: #f3f4f6;
   --text-secondary: #9ca3af;
-  
+
   /* Aura Aura Energy Glow Colors */
-  --glow-focus: rgba(56, 189, 248, 0.6);      /* sky blue */
-  --glow-serenity: rgba(52, 211, 153, 0.6);   /* emerald */
-  --glow-passion: rgba(251, 113, 133, 0.6);   /* rose */
-  --glow-wisdom: rgba(167, 139, 250, 0.6);    /* violet */
+  --glow-focus: rgba(56, 189, 248, 0.6);
+  /* sky blue */
+  --glow-serenity: rgba(52, 211, 153, 0.6);
+  /* emerald */
+  --glow-passion: rgba(251, 113, 133, 0.6);
+  /* rose */
+  --glow-wisdom: rgba(167, 139, 250, 0.6);
+  /* violet */
 
   --font-sans: var(--font-geist-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-mono: var(--font-geist-mono), monospace;
@@ -21,7 +25,8 @@
   margin: 0;
 }
 
-html, body {
+html,
+body {
   width: 100%;
   height: 100%;
   overflow-x: hidden;
@@ -226,14 +231,17 @@ html, body {
   background: #38bdf8;
   color: rgba(56, 189, 248, 0.8);
 }
+
 .slider-serenity::-webkit-slider-thumb {
   background: #34d399;
   color: rgba(52, 211, 153, 0.8);
 }
+
 .slider-passion::-webkit-slider-thumb {
   background: #fb7185;
   color: rgba(251, 113, 133, 0.8);
 }
+
 .slider-wisdom::-webkit-slider-thumb {
   background: #a78bfa;
   color: rgba(167, 139, 250, 0.8);
@@ -568,10 +576,13 @@ html, body {
 
 /* Animation keyframes */
 @keyframes pulse-glow {
-  0%, 100% {
+
+  0%,
+  100% {
     transform: scale(1);
     box-shadow: 0 0 15px rgba(167, 139, 250, 0.4);
   }
+
   50% {
     transform: scale(1.05);
     box-shadow: 0 0 25px rgba(56, 189, 248, 0.6);
@@ -586,4 +597,26 @@ html, body {
 .aura-svg {
   width: 100%;
   height: 100%;
+}
+
+.footer {
+  background-color: #111827;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+  margin-top: 50px;
+}
+
+.footer h2 {
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+.footer p {
+  margin: 12px 0;
+  line-height: 1.6;
+}
+
+.footer strong {
+  color: #38bdf8;
 }
