@@ -8,7 +8,7 @@ import IntentionBoard from "../components/IntentionBoard";
 
 export default function Home() {
   const [audioEngine, setAudioEngine] = useState(null);
-  
+
   // Aura levels
   const [focus, setFocus] = useState(50);
   const [serenity, setSerenity] = useState(50);
@@ -38,7 +38,7 @@ export default function Home() {
         <div className="logo-group">
           <div className="logo-icon"></div>
           <div>
-            <h1 className="logo-text">AETHERIA</h1>
+            <h1 className="logo-text">AETHERIA WEBSITE</h1>
             <p className="subtitle">Cosmic Aura & Ambient Space</p>
           </div>
         </div>
