@@ -38,7 +38,7 @@ export default function Home() {
         <div className="logo-group">
           <div className="logo-icon"></div>
           <div>
-            <h1 className="logo-text">AETHERIA WEBSITE</h1>
+            <h1 className="logo-text">AETHERIA WEBSITE - Version 2</h1>
             <p className="subtitle">Cosmic Aura & Ambient Space</p>
           </div>
         </div>
